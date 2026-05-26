@@ -1,0 +1,16 @@
+{
+  "tool_name": "Stock Direction Analyzer",
+  "description": "Estimates short-term and long-term stock direction using technical trend and scoring.",
+  "files": [
+    "stock_direction_analyzer.py",
+    "stock_direction_app.py",
+    "stock_direction_analyzer_notebook.ipynb",
+    "requirements_stock_analyzer.txt",
+    "README.md"
+  ],
+  "usage": [
+    "pip install -r requirements_stock_analyzer.txt",
+    "streamlit run stock_direction_app.py",
+    "from stock_direction_analyzer import analyze_stock"
+  ]
+}
